@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Daniel Louis Balubar, BSIT Computer Security at Asia Pacific College, in an 8-bit DANIEL-OS window" width="100%">
+<img src="banner-8bit.svg" alt="Daniel Louis Balubar, BSIT Computer Security at Asia Pacific College, in an 8-bit DANIEL-OS window" width="100%">
 
 [![Typing intro](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=1000&color=3DD6C6&center=true&vCenter=true&width=760&height=40&lines=C%3A%5C%3E+BUILT+AN+8-BIT+SIEM+ATTACK+REPLAY;C%3A%5C%3E+LEAD+DEVELOPER+OF+CHRIS;C%3A%5C%3E+WAZUH+%7C+MISP+%7C+HACK+THE+BOX+%7C+TRYHACKME)](https://danielbalubar.dev)
 
@@ -17,14 +17,14 @@
 
 </div>
 
-<img src="divider.svg" alt="" width="100%">
+<img src="divider-8bit.svg" alt="" width="100%">
 
 ### ▸ ABOUT_ME.TXT
 
 - 🛡️ **Security:** I study security operations with Wazuh SIEM and MISP threat intelligence, and practice on Hack The Box and TryHackMe
 - 🧬 **Turning paperwork into data:** I like making messy, paper based processes into simple apps people actually use
 
-<img src="divider.svg" alt="" width="100%">
+<img src="divider-8bit.svg" alt="" width="100%">
 
 ### ▸ DANIEL-OS.EXE &nbsp;·&nbsp; featured project
 
@@ -80,7 +80,7 @@
   <img src="https://streak-stats.demolab.com?user=DanielBalubar&background=0B1020&border=3DD6C6&ring=3DD6C6&fire=FF4D5E&currStreakNum=4ADE80&currStreakLabel=3DD6C6&sideNums=E6EAF2&sideLabels=FBBF24&dates=8A93B0&border_radius=0" alt="Daniel's contribution streak" height="170">
 </p>
 
-<img src="divider.svg" alt="" width="100%">
+<img src="divider-8bit.svg" alt="" width="100%">
 
 ### ▸ PROJECTS.DIR
 
@@ -98,6 +98,6 @@
 [![Website](https://img.shields.io/badge/Website-danielbalubar.dev-FF4D5E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://danielbalubar.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniel_Louis_Balubar-2F55D4?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-louis-balubar-3a6218193/)
 
-<img src="divider.svg" alt="" width="100%">
+<img src="divider-8bit.svg" alt="" width="100%">
 
 <p align="center"><sub>DANIEL-OS v1.0 · press START at <a href="https://danielbalubar.dev">danielbalubar.dev</a></sub></p>
