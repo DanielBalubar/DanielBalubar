@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner-8bit.svg" alt="Daniel Louis Balubar, BSIT Computer Security at Asia Pacific College, in an 8-bit DANIEL-OS window" width="100%">
+<img src="banner-siem.svg" alt="Daniel Louis Balubar, BSIT Computer Security at Asia Pacific College, in an 8-bit DANIEL-OS window, with an animated scene of a SIEM catching an attacker" width="100%">
 
 [![Typing intro](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=1000&color=3DD6C6&center=true&vCenter=true&width=760&height=40&lines=C%3A%5C%3E+BUILT+AN+8-BIT+SIEM+ATTACK+REPLAY;C%3A%5C%3E+LEAD+DEVELOPER+OF+CHRIS;C%3A%5C%3E+WAZUH+%7C+MISP+%7C+HACK+THE+BOX+%7C+TRYHACKME)](https://danielbalubar.dev)
 
